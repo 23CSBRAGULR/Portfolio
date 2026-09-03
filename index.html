@@ -9,18 +9,19 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="Stylesheet.css">
-  </head>
+</head>
 <body>
   <header>
     <img src="Blazers.png" alt="Ragul Raguraman" style="width: 175px; height: 175px; border-radius: 50%; object-fit: cover; margin-bottom: 1rem; box-shadow: 0 4px 12px rgba(0,0,0,0.4);" />
     <h1 style="font-size: 32px; margin:0%; padding: 0%;">Ragul Raguraman</h1>
-    <p>B.Sc. Computer Science Student | Aspiring Full-Stack Developer</p>
+    <p>ServiceNow Developer | CPQ Specialist</p>
     <nav>
       <ul>
         <li><a href="#about">About</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
         <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -29,39 +30,130 @@
   <section id="about">
     <h2 class="subHeadings">About me</h2>
     <p style="text-align: justify; text-indent: 3rem; gap: 8px;">
-      I'm Ragul Raguraman, a Final Year Computer Science student at RVS College of Arts and Science,
-      expected to graduate in 2026. I'm passionate about programming, especially Java and problem solving.
-      I enjoy taking on logical challenges and building solutions with purpose.
+      I'm Ragul Raguraman, a ServiceNow Developer with one year of hands-on experience across CPQ,
+      Sales and Order Management, ITSM, CSM, and FSM. I specialize in Logik.io CPQ — configuring
+      product models, pricing logic, and REST API integrations with ServiceNow — and I enjoy turning
+      ambiguous business requirements into tested, working automation.
     </p>
-    <!-- ✅ GitHub Button (optional) -->
     <p><a class="contactBtn" href="https://github.com/23CSBRAGULR" target="_blank">GitHub Profile</a></p>
-    <!-- ✅ Resume Button -->
-    <p><a class="contactBtn" href="RagulATS.pdf" download>Download Resume</a></p>
+    <p><a class="contactBtn" href="Ragul_Raguraman_ServiceNow_Developer_Resume.pdf" download>Download Resume</a></p>
+  </section>
+
+  <section id="skills">
+    <h2 class="subHeadings">Skills</h2>
+    <div class="skillGroup">
+      <p class="skillLabel">CPQ</p>
+      <div class="tagRow">
+        <span class="tag">Logik.io</span>
+        <span class="tag">Configurable Products</span>
+        <span class="tag">Blueprints</span>
+        <span class="tag">Fields &amp; Layouts</span>
+        <span class="tag">Rules</span>
+        <span class="tag">Bill of Materials</span>
+      </div>
+    </div>
+    <div class="skillGroup">
+      <p class="skillLabel">ServiceNow Development</p>
+      <div class="tagRow">
+        <span class="tag">Business Rules</span>
+        <span class="tag">Client Scripts</span>
+        <span class="tag">Script Includes</span>
+        <span class="tag">Workflows</span>
+        <span class="tag">Flow Designer</span>
+      </div>
+    </div>
+    <div class="skillGroup">
+      <p class="skillLabel">Sales &amp; Order Management</p>
+      <div class="tagRow">
+        <span class="tag">Product Management</span>
+        <span class="tag">Pricing Management</span>
+        <span class="tag">Lead &amp; Opportunity</span>
+        <span class="tag">Quote Management</span>
+        <span class="tag">Order Management</span>
+      </div>
+    </div>
+    <div class="skillGroup">
+      <p class="skillLabel">Integrations</p>
+      <div class="tagRow">
+        <span class="tag">Logik.io &#8596; ServiceNow</span>
+      </div>
+    </div>
+    <div class="skillGroup">
+      <p class="skillLabel">Languages</p>
+      <div class="tagRow">
+        <span class="tag">JavaScript</span>
+        <span class="tag">Java</span>
+      </div>
+    </div>
+    <div class="skillGroup">
+      <p class="skillLabel">Other Modules</p>
+      <div class="tagRow">
+        <span class="tag">ITSM</span>
+        <span class="tag">CSM</span>
+        <span class="tag">FSM</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2 class="subHeadings">Experience</h2>
+
+    <div class="roleCard">
+      <div class="roleHead">
+        <p class="roleTitle">ServiceNow Developer <span class="roleCompany">— Zeb</span></p>
+        <p class="roleDates">Apr 2026 – Present</p>
+      </div>
+      <p class="roleNote">Internal transition from Avasoft</p>
+      <ul>
+        <li>Owned the full lifecycle of onboarding Logik.io CPQ into the organization's own ServiceNow instance — from post-acquisition evaluation through configuration and API integration.</li>
+        <li>Designed multiple Logik.io–ServiceNow integrations across several vendor instances, and built an end-to-end CPQ workflow for a client demo.</li>
+        <li>Delivered business-focused automation for subscription renewals, quote expiry, and return-fraud prevention design.</li>
+      </ul>
+    </div>
+
+    <div class="roleCard">
+      <div class="roleHead">
+        <p class="roleTitle">ServiceNow Developer <span class="roleCompany">— Avasoft</span></p>
+        <p class="roleDates">Sep 2025 – Mar 2026</p>
+      </div>
+      <ul>
+        <li>Self-taught Logik.io CPQ from scratch, including its transition to a native ServiceNow CPQ following the Logik.io acquisition — the first in the organization to master it purely through documentation.</li>
+        <li>Delivered an end-to-end Sales and Order Management implementation across product, pricing, lead, opportunity, quote, and order management.</li>
+        <li>Integrated Logik.io CPQ into ServiceNow and implemented multiple customer-specific price lists.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 class="subHeadings">Key Projects</h2>
+    <ul class="projectList">
+      <li>
+        <p class="projectTitle">ServiceNow CSM &amp; FSM Demo Implementation <span class="projectMeta">Avasoft · Nov 2025 – Jan 2026</span></p>
+        <p>Self-taught case-to-work-order lifecycle; configured 10 SLA definitions across 5 priority levels with breach notifications, and built a manager dashboard for real-time SLA and case visibility.</p>
+      </li>
+      <li>
+        <p class="projectTitle">Sales &amp; Order Management + CPQ Implementation <span class="projectMeta">Avasoft · Feb – Mar 2026</span></p>
+        <p>Delivered the full Order Management lifecycle — enrichment, decomposition, orchestration, and fulfillment — plus lead scoring and customer-specific quote templates.</p>
+      </li>
+      <li>
+        <p class="projectTitle">Quote Expiry Automation <span class="projectMeta">Zeb · Jun 2026</span></p>
+        <p>Built condition-based expiry reminders and a Win-Back Task flow that surfaces post-expiry pricing changes so agents can re-engage customers transparently.</p>
+      </li>
+      <li>
+        <p class="projectTitle">Subscription Renewal Automation <span class="projectMeta">Zeb · Mar – May 2026</span></p>
+        <p>Built a two-stage mining pipeline (Script Include + Now Assist AI) to surface genuine renewal interest from customer communications, with SLA-driven agent follow-up.</p>
+      </li>
+      <li>
+        <p class="projectTitle">RMA Fraud Prevention — Concept &amp; Design <span class="projectMeta">Zeb · Jul – Aug 2026</span></p>
+        <p>Designed a behavioral detection model and human-in-the-loop decision flow to flag serial-returner abuse without auto-denying legitimate customers.</p>
+      </li>
+    </ul>
   </section>
 
   <section id="education">
     <h2 class="subHeadings">Education</h2>
     <ul>
-      <li style="font-weight: light;">B.Sc. Computer Science | <strong>76% CGPA</strong><br> <a class="educatedAt" href="https://rvscas.ac.in/">RVS College of Arts and Science</a>, Sulur (2023 - 2026)</li>
-      <li style="font-weight: light;">HSC | <strong>79%</strong><br> <a class="educatedAt" href="https://srkv.org/at-sri-ramakrishna-vidyalaya-matric-hr-sec-school-ammapalayam-tirupur-125th-celebration-of-chicago-addresses/">Sri Ramakrishna Vidyalaya Matric. Hr. Sec. School</a>, Tirupur (2023)</li>
-      <li style="font-weight: light;">SSLC | <strong>All Pass</strong><br> <a class="educatedAt" href="https://srkv.org/at-sri-ramakrishna-vidyalaya-matric-hr-sec-school-ammapalayam-tirupur-125th-celebration-of-chicago-addresses/">Sri Ramakrishna Vidyalaya Matric. Hr. Sec. School</a>, Tirupur (2021)</li>
-    </ul>
-  </section>
-
-  <section id="projects">
-    <h2 class="subHeadings">Project</h2>
-    <ul>
-      <!-- <li><a class="projectInfo" href="https://github.com/23CSBRAGULR/BookWhereYouPlay"><strong>Turf Booking Website </strong></a> - Team Project - Currently in Progress. A web platform to book turf slots online.</li> -->
-      <li><a class="projectInfo" href="https://github.com/23CSBRAGULR/Bill_It"><strong>Medical Shop Billing Software </strong></a> - A billing software for medical shops that allows Selection, Insertion, Deletion & Modification</li>
-    </ul>
-  </section>
-
-  <section id="experience">
-    <h2 class="subHeadings">Experience</h2>
-    <ul>
-      <li>Java Premier League <strong>(JPL) Leader</strong>: 1st place (2024), 2nd place (2025)<br>- Hosted by <a class="experienceInfo" href="https://rvscas.ac.in/">RVS College of Arts and Science</a>, Sulur</li>
-      <li><strong>Managed database</strong> at <a class="experienceInfo" href="https://www.google.com/maps/place/VR+Clinic/@11.1410376,77.3087456,17z/data=!3m1!4b1!4m6!3m5!1s0x3ba90761e66ff88b:0xbab1b3e76bb4308a!8m2!3d11.1410323!4d77.3113205!16s%2Fg%2F11w42_ykgv?entry=ttu&g_ep=EgoyMDI1MDYzMC4wIKXMDSoASAFQAw%3D%3D">VR Clinic</a>, Tiruppur (2023 - 2025)</li>
-      <li><strong>Managed database</strong> at <a class="experienceInfo" href="https://www.google.com/maps/place/Arasu+Medicals+-+B/@11.1525058,77.3202982,17z/data=!3m1!4b1!4m6!3m5!1s0x3ba906856cc2000d:0xee36c8614fa4d0fe!8m2!3d11.1525005!4d77.3228731!16s%2Fg%2F11gskl5py3?entry=ttu&g_ep=EgoyMDI1MDYzMC4wIKXMDSoASAFQAw%3D%3D">Arasu Medicals</a>, Tiruppur (2023)</li>
+      <li>B.Sc. Computer Science | <strong>76% CGPA</strong><br> <a class="educatedAt" href="https://rvscas.ac.in/">RVS College of Arts and Science</a>, Sulur (2023 - 2026)</li>
     </ul>
   </section>
 
@@ -69,12 +161,11 @@
     <h2 class="subHeadings">Contact me</h2>
     <p class="contents">Email : <a class="contactInfo" href="https://mail.google.com/mail/?view=cm&to=ragulraguraman1269@gmail.com&su=Contact%20from%20Portfolio%20Website&body=Hi%20Ragul" target="_blank"><b>ragulraguraman1269@gmail.com</b></a></p>
     <p class="contents">LinkedIn : <a class="contactInfo" href="https://www.linkedin.com/in/ragulraguraman"><b>Ragul Raguraman</b></a></p>
-    <p class="contents">X (Twitter) : <a class="contactInfo" href="https://x.com/ragulraguraman"><b>@ragulraguraman</b></a></p>
-    <p class="contents">Instagram : <a class="contactInfo" href="https://www.instagram.com/itsragulr"><b>itsragulr</b></a></p>
+    <p class="contents">GitHub : <a class="contactInfo" href="https://github.com/23CSBRAGULR"><b>23CSBRAGULR</b></a></p>
   </section>
 
   <footer>
-    <p class="copyright">&copy; 2025 Ragul Raguraman</p>
+    <p class="copyright">&copy; 2026 Ragul Raguraman</p>
   </footer>
 
   <script>
