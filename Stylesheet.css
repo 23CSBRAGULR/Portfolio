@@ -6,7 +6,6 @@ body {
     color: #dadada;
     font-size: 18px;
 }
-
 header {
     background: rgba(30, 30, 30, 0.75);
     color: white;
@@ -17,18 +16,15 @@ header {
     box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
     border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
-
 nav ul {
     list-style-type: none;
     padding: 0;
     margin-top: 1rem;
 }
-
 nav ul li {
     display: inline;
     margin: 0 15px;
 }
-
 nav ul li a {
     color: #919191;
     text-decoration: none;
@@ -36,11 +32,9 @@ nav ul li a {
     font-size: large;
     transition: color 0.3s ease;
 }
-
 nav ul li a:hover {
     color: #ffffff;
 }
-
 section {
     padding: 2rem;
     max-width: 800px;
@@ -52,27 +46,23 @@ section {
     -webkit-backdrop-filter: blur(20px);
     border: 1px solid rgba(255, 255, 255, 0.18);
 }
-
 h2 {
     background: rgb(32, 32, 32);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
-
 .educatedAt {
     margin: 0;
     padding: 0;
     display: inline-block;
     text-decoration: none;
-    font-weight: normal; 
+    font-weight: normal;
     color: white;
 }
-
 .educatedAt:hover {
     color:rgba(30, 30, 30, 0.75);
     transition: color 0.2s ease;
 }
-
 footer {
     text-align: center;
     padding: 1rem;
@@ -84,29 +74,24 @@ footer {
     border-top: 1px solid rgba(255, 255, 255, 0.1);
     margin-top: 2rem;
 }
-
 ul {
     line-height: 1.6;
 }
-    
+
 .contactInfo, .projectInfo, .experienceInfo {
     text-decoration: none;
     color: white;
 }
-
 .contactInfo:hover, .projectInfo:hover, .experienceInfo:hover {
     color:rgba(30, 30, 30, 0.75);
     transition: color 0.2s ease;
 }
-
 .contents {
     padding-left: 25px;
 }
-
 header {
       position: relative; /* Required for spotlight effect */
     }
-
     header::before {
       content: "";
       position: absolute;
@@ -120,17 +105,14 @@ header {
       pointer-events: none;
       filter: blur(30px);
     }
-
     header img {
       position: relative;
       z-index: 1;
       transition: transform 0.3s ease;
     }
-
     header img:hover {
       transform: scale(1.05);
     }
-
     .contactBtn {
       display: inline-block;
       padding: 0.6rem 1.2rem;
@@ -142,7 +124,6 @@ header {
       font-weight: 600;
       transition: background 0.4s ease, transform 0.2s ease;
     }
-
     .contactBtn:hover {
       background-color: #505050;
       color: #eaeaea;
@@ -154,51 +135,165 @@ header {
       border-radius: 10px;
     }
 
+/* ---------- New: Skills section ---------- */
+.skillGroup {
+    margin-bottom: 1.2rem;
+}
+.skillGroup:last-child {
+    margin-bottom: 0;
+}
+.skillLabel {
+    margin: 0 0 0.5rem 0;
+    font-weight: 600;
+    color: #ffffff;
+    font-size: 0.95rem;
+}
+.tagRow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+.tag {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: #dadada;
+    padding: 0.35rem 0.85rem;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+/* ---------- New: Experience section ---------- */
+.roleCard {
+    padding: 1.2rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.roleCard:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+.roleCard:first-child {
+    padding-top: 0;
+}
+.roleHead {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.3rem 1rem;
+}
+.roleTitle {
+    margin: 0;
+    font-weight: 600;
+    color: #ffffff;
+    font-size: 1.05rem;
+}
+.roleCompany {
+    font-weight: 400;
+    color: #b5b5b5;
+}
+.roleDates {
+    margin: 0;
+    color: #919191;
+    font-size: 0.9rem;
+    white-space: nowrap;
+}
+.roleNote {
+    margin: 0.15rem 0 0.6rem 0;
+    font-size: 0.85rem;
+    font-style: italic;
+    color: #919191;
+}
+.roleCard ul {
+    margin: 0.5rem 0 0 0;
+    padding-left: 1.2rem;
+}
+.roleCard li {
+    margin-bottom: 0.4rem;
+}
+.roleCard li:last-child {
+    margin-bottom: 0;
+}
+
+/* ---------- New: Projects section ---------- */
+.projectList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.projectList li {
+    padding: 1rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.projectList li:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+.projectList li:first-child {
+    padding-top: 0;
+}
+.projectTitle {
+    margin: 0 0 0.35rem 0;
+    font-weight: 600;
+    color: #ffffff;
+}
+.projectMeta {
+    font-weight: 400;
+    color: #919191;
+    font-size: 0.85rem;
+    margin-left: 0.4rem;
+}
+.projectList li p:last-child {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
 @media (max-width: 600px) {
   body {
     font-size: 16px;
     padding: 1rem;
   }
-
   section {
     padding: 1.2rem;
     margin: 1rem auto;
     max-width: 95%;
   }
-
   header img {
     width: 90px;
     height: 90px;
   }
-
   nav ul {
     padding: 0;
     text-align: center;
   }
-
   nav ul li {
     display: block;
     margin: 0.5rem 0;
   }
-
   nav ul li a {
     font-size: 1rem;
   }
-
   h1 {
     font-size: 1.5rem;
   }
-
   h2 {
     font-size: 1.2rem;
   }
-
   p, li {
     font-size: 0.95rem;
     line-height: 1.6;
   }
-
   .contents {
     padding-left: 15px;
+  }
+  .roleHead {
+    flex-direction: column;
+  }
+  .projectMeta {
+    display: block;
+    margin-left: 0;
+    margin-top: 0.15rem;
   }
 }
