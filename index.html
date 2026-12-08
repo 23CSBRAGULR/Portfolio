@@ -15,18 +15,19 @@
     <img src="Blazers.png" alt="Ragul Raguraman" style="width: 175px; height: 175px; border-radius: 50%; object-fit: cover; margin-bottom: 1rem; box-shadow: 0 4px 12px rgba(0,0,0,0.4);" />
     <h1 style="font-size: 32px; margin:0%; padding: 0%;">Ragul Raguraman</h1>
     <p>ServiceNow Developer | Contract Management Pro | Lead-to-Order</p>
-    <nav>
-      <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#certifications">Certifications</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
   </header>
+
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
 
   <section id="about">
     <h2 class="subHeadings">About me</h2>
@@ -214,12 +215,60 @@
   </footer>
 
   <script>
+    const nav = document.querySelector('nav');
     const navLinks = document.querySelectorAll('nav a');
+    const sections = Array.from(document.querySelectorAll('section[id]'));
+
+    // Keep section headings clear of the pinned menu, whatever its height on this screen
+    function setNavHeight() {
+      document.documentElement.style.setProperty('--nav-height', nav.offsetHeight + 'px');
+    }
+    setNavHeight();
+    window.addEventListener('resize', setNavHeight);
+
+    // Brighten the menu item for the section currently on screen
+    function setActive(id) {
+      navLinks.forEach(link => {
+        link.classList.toggle('active', link.getAttribute('href') === '#' + id);
+      });
+    }
+    function updateActiveLink() {
+      const line = nav.offsetHeight + window.innerHeight * 0.3;
+      let current = null;
+      sections.forEach(section => {
+        if (section.getBoundingClientRect().top <= line) current = section.id;
+      });
+      // At the very bottom of the page, the last section is the one being read
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+        current = sections[sections.length - 1].id;
+      }
+      setActive(current);
+    }
+
+    // After a menu click, keep the clicked item lit until the visitor scrolls again
+    let followingClick = false;
+    let scrollEndTimer;
+    let ticking = false;
+    window.addEventListener('scroll', () => {
+      clearTimeout(scrollEndTimer);
+      scrollEndTimer = setTimeout(() => { followingClick = false; }, 200);
+      if (followingClick || ticking) return;
+      ticking = true;
+      requestAnimationFrame(() => { updateActiveLink(); ticking = false; });
+    });
+    window.addEventListener('resize', updateActiveLink);
+    updateActiveLink();
+
     navLinks.forEach(link => {
       link.addEventListener('click', function(e) {
         e.preventDefault();
         const section = document.querySelector(this.getAttribute('href'));
+        followingClick = true;
+        setActive(section.id);
         section.scrollIntoView({ behavior: 'smooth' });
+        // Move focus to the section so the clicked link doesn't keep its focus box
+        section.setAttribute('tabindex', '-1');
+        section.focus({ preventScroll: true });
       });
     });
   </script>
