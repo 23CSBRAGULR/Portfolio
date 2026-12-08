@@ -3,7 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ragul Raguraman | Portfolio</title>
+  <title>Ragul Raguraman | ServiceNow Developer</title>
+  <meta name="description" content="Ragul Raguraman, ServiceNow Developer with 1+ years of experience in Contract Management Pro, Sales and Order Management and Logik.io CPQ. Projects, certifications and resume." />
+
+  <!-- Link preview when the site is shared on LinkedIn, WhatsApp, email, etc. -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://23csbragulr.github.io/Portfolio/" />
+  <meta property="og:title" content="Ragul Raguraman | ServiceNow Developer" />
+  <meta property="og:description" content="ServiceNow Developer with 1+ years of experience in Contract Management Pro, Sales and Order Management and Logik.io CPQ. Projects, certifications and resume." />
+  <meta property="og:image" content="https://23csbragulr.github.io/Portfolio/Thumbnail.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+
   <link rel="icon" href="TitleLogo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,12 +24,18 @@
 </head>
 <body>
   <header>
-    <img src="Blazers.png" alt="Ragul Raguraman" style="width: 175px; height: 175px; border-radius: 50%; object-fit: cover; margin-bottom: 1rem; box-shadow: 0 4px 12px rgba(0,0,0,0.4);" />
+    <img src="Blazers.jpg" alt="Ragul Raguraman" style="width: 175px; height: 175px; border-radius: 50%; object-fit: cover; margin-bottom: 1rem; box-shadow: 0 4px 12px rgba(0,0,0,0.4);" />
     <h1 style="font-size: 32px; margin:0%; padding: 0%;">Ragul Raguraman</h1>
     <p>ServiceNow Developer | Contract Management Pro | Lead-to-Order</p>
+    <!-- Shown on smaller screens, where the menu has no room for the buttons -->
+    <div class="headerBtns">
+      <a class="contactBtn" href="https://github.com/23CSBRAGULR" target="_blank" rel="noopener">GitHub Profile</a>
+      <a class="contactBtn" href="./Resumes/Ragul_Raguraman_ServiceNow_Developer_Resume.pdf" download>Download Resume</a>
+    </div>
   </header>
 
   <nav>
+    <a class="contactBtn navBtn navBtnLeft" href="https://github.com/23CSBRAGULR" target="_blank" rel="noopener">GitHub Profile</a>
     <ul>
       <li><a href="#about">About</a></li>
       <li><a href="#skills">Skills</a></li>
@@ -27,6 +45,7 @@
       <li><a href="#education">Education</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
+    <a class="contactBtn navBtn navBtnRight" href="./Resumes/Ragul_Raguraman_ServiceNow_Developer_Resume.pdf" download>Download Resume</a>
   </nav>
 
   <section id="about">
@@ -38,8 +57,6 @@
       Before that, I worked on Sales and Order Management and Logik.io CPQ, which I taught myself after
       ServiceNow acquired it. I enjoy turning ambiguous business requirements into tested, working automation.
     </p>
-    <p><a class="contactBtn" href="https://github.com/23CSBRAGULR" target="_blank">GitHub Profile</a></p>
-    <p><a class="contactBtn" href="./Resumes/Ragul_Raguraman_ServiceNow_Developer_Resume.pdf" download>Download Resume</a></p>
   </section>
 
   <section id="skills">
@@ -128,7 +145,7 @@
 
     <div class="roleCard">
       <div class="roleHead">
-        <p class="roleTitle">Junior ServiceNow Consultant <span class="roleCompany">— Luminant Works Global</span></p>
+        <p class="roleTitle">Junior ServiceNow Consultant <span class="roleCompany">— <a class="companyLink" href="https://www.luminantworks.com/" target="_blank" rel="noopener">Luminant Works Global</a></span></p>
         <p class="roleDates">Oct 2026 – Present</p>
       </div>
       <ul>
@@ -140,7 +157,7 @@
 
     <div class="roleCard">
       <div class="roleHead">
-        <p class="roleTitle">ServiceNow Analyst <span class="roleCompany">— Zeb</span></p>
+        <p class="roleTitle">ServiceNow Analyst <span class="roleCompany">— <a class="companyLink" href="https://zeb.co/" target="_blank" rel="noopener">Zeb</a></span></p>
         <p class="roleDates">Apr 2026 – Aug 2026</p>
       </div>
       <p class="roleNote">Internal transition from Avasoft</p>
@@ -153,7 +170,7 @@
 
     <div class="roleCard">
       <div class="roleHead">
-        <p class="roleTitle">ServiceNow Analyst <span class="roleCompany">— Avasoft</span></p>
+        <p class="roleTitle">ServiceNow Analyst <span class="roleCompany">— <a class="companyLink" href="https://avasoft.com/" target="_blank" rel="noopener">Avasoft</a></span></p>
         <p class="roleDates">Sep 2025 – Mar 2026</p>
       </div>
       <ul>
@@ -167,24 +184,124 @@
 
   <section id="projects">
     <h2 class="subHeadings">Key Projects</h2>
-    <ul class="projectList">
-      <li>
-        <p class="projectTitle">CMPro Lead-to-Order Implementation <span class="projectMeta">Luminant Works · Oct 2026 – Present</span></p>
-        <p>Built the quote-to-signed-contract journey on Contract Management Pro for a global telecom client: Initiate Contract on approved quotes, MSAs generated automatically with live quote data, a Legal approval flow in Flow Designer, DocuSign e-signature and an automated contract lifecycle.</p>
-      </li>
-      <li>
-        <p class="projectTitle">Quote Expiry Automation <span class="projectMeta">Zeb · Jun 2026</span></p>
-        <p>Built condition-based expiry reminders and a Win-Back Task flow that surfaces post-expiry pricing changes so agents can re-engage customers transparently.</p>
-      </li>
-      <li>
-        <p class="projectTitle">Subscription Renewal Automation <span class="projectMeta">Avasoft / Zeb · Mar – May 2026</span></p>
-        <p>Built a two-stage mining pipeline (Script Include + Now Assist AI) to surface genuine renewal interest from customer communications, with SLA-driven agent follow-up.</p>
-      </li>
-      <li>
-        <p class="projectTitle">Sales &amp; Order Management + CPQ Implementation <span class="projectMeta">Avasoft · Feb – Mar 2026</span></p>
-        <p>Delivered the full Order Management lifecycle — enrichment, decomposition, orchestration, and fulfillment — plus lead scoring and customer-specific quote templates.</p>
-      </li>
-    </ul>
+    <div class="projectList">
+
+      <div class="projectItem open">
+        <button class="projectHeader" type="button" aria-expanded="true" aria-controls="project-cmpro">
+          <span class="projectTitle">CMPro Lead-to-Order Implementation <span class="projectMeta">Luminant Works · Oct 2026 – Present</span></span>
+          <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
+        </button>
+        <div class="projectBody" id="project-cmpro">
+          <div class="projectInner">
+            <div class="projectContent">
+              <p>Implementing ServiceNow Contract Management Pro for a global satellite and digital connectivity provider's Lead-to-Order programme, so a completed sales quote becomes a generated, Legal-approved and DocuSign-signed contract in one connected flow.</p>
+              <ul>
+                <li>Enabled "Initiate Contract" on completed quotes, shown only on appropriate quotes based on quote status and user role, with checks that block duplicate requests and a mapper that carries quote data onto the contract.</li>
+                <li>Built Master Service Agreement templates with the ServiceNow Word add-in in branded business-unit variants, chosen automatically by template rules and filled with live party, legal-entity, agreement and signatory data.</li>
+                <li>Built the commercial annex: quote lines split into one-time and monthly recurring charge tables, with scripted totals and a Total Contract Value based on each line's term.</li>
+                <li>Designed the Legal approval process in Flow Designer, with a custom action that finds the right approver from a legal-entity and business-unit matrix, approve/reject by email reply, and DocuSign e-signature allowed only after approval.</li>
+                <li>Automated contract intake and lifecycle: requests go to the account's Key Account Manager, a daily scheduled job activates and expires contracts by date, and a "Contract Author" persona role gives every Key Account Manager consistent access.</li>
+              </ul>
+              <div class="tagRow">
+                <span class="tag">Contract Management Pro</span>
+                <span class="tag">Word Add-in Templates</span>
+                <span class="tag">Flow Designer</span>
+                <span class="tag">DocuSign</span>
+                <span class="tag">Script Includes</span>
+                <span class="tag">Scheduled Jobs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="projectItem">
+        <button class="projectHeader" type="button" aria-expanded="false" aria-controls="project-quote-expiry">
+          <span class="projectTitle">Quote Expiry Automation <span class="projectMeta">Zeb · Jun 2026</span></span>
+          <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
+        </button>
+        <div class="projectBody" id="project-quote-expiry">
+          <div class="projectInner">
+            <div class="projectContent">
+              <p>Quotes were expiring silently, with no follow-up and no way to tell whether prices had changed before contacting the customer again. Designed and delivered an expiry lifecycle that turns lapsed quotes into structured win-back opportunities.</p>
+              <ul>
+                <li>A daily scheduled flow sends tiered reminders to customers and agents 7, 3 and 1 day(s) before expiry, while a message on the quote form shows the days remaining with rising urgency.</li>
+                <li>On the expiry date, the quote moves automatically to an Expired state, with an audit trail and a notice to the rep and their manager.</li>
+                <li>After a short buffer period, a Script Include checks every line item for price changes against the current catalog and for special pricing, and posts the per-line results to the quote.</li>
+                <li>A Win-Back Task is created with that price summary, set to high priority when prices have moved, so agents re-engage customers with current pricing.</li>
+                <li>Agents can extend the quote, reactivate it or create a new version, and quotes with no customer response are closed automatically. Reminder intervals and waiting periods are configurable.</li>
+              </ul>
+              <div class="tagRow">
+                <span class="tag">Flow Designer</span>
+                <span class="tag">Script Includes</span>
+                <span class="tag">Business Rules</span>
+                <span class="tag">Client Scripts</span>
+                <span class="tag">Notifications</span>
+                <span class="tag">System Properties</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="projectItem">
+        <button class="projectHeader" type="button" aria-expanded="false" aria-controls="project-renewal">
+          <span class="projectTitle">Subscription Renewal Automation <span class="projectMeta">Avasoft / Zeb · Mar – May 2026</span></span>
+          <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
+        </button>
+        <div class="projectBody" id="project-renewal">
+          <div class="projectInner">
+            <div class="projectContent">
+              <p>Renewals were being missed, and customers' interest in other products sat buried in their emails and cases. Built automation that opens renewals early, scores account health and surfaces what each customer has shown interest in.</p>
+              <ul>
+                <li>A daily scanner creates a renewal opportunity 60 days before each contract ends, cloning the products from the existing contract and assigning it to an agent.</li>
+                <li>A Script Include scores account health from recent ticket volume and SLA breaches: at-risk accounts get a 15-day SLA and a manager alert, healthy ones a 30-day SLA.</li>
+                <li>A two-stage pipeline scans 12 months of emails, cases and activities: a keyword filter finds product mentions, then a Now Assist AI skill rates each one as strong, moderate or weak interest.</li>
+                <li>Agents see the results in a Recommended Products tab built in UI Builder, with the evidence for each product and one-click adding to the opportunity.</li>
+                <li>Renewals left untouched 15 days before expiry are escalated automatically, whatever the health score.</li>
+              </ul>
+              <div class="tagRow">
+                <span class="tag">Now Assist Skill Kit</span>
+                <span class="tag">Flow Designer</span>
+                <span class="tag">Script Includes</span>
+                <span class="tag">Task SLAs</span>
+                <span class="tag">UI Builder</span>
+                <span class="tag">Scheduled Jobs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="projectItem">
+        <button class="projectHeader" type="button" aria-expanded="false" aria-controls="project-som">
+          <span class="projectTitle">Sales &amp; Order Management + CPQ Implementation <span class="projectMeta">Avasoft · Feb – Mar 2026</span></span>
+          <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
+        </button>
+        <div class="projectBody" id="project-som">
+          <div class="projectInner">
+            <div class="projectContent">
+              <p>Delivered an end-to-end Sales and Order Management implementation covering the full journey from lead to fulfilled order, with Logik.io CPQ handling configurable products.</p>
+              <ul>
+                <li>Set up the Order Management lifecycle: order enrichment, decomposition (cloning and customizing out-of-the-box logic per product, resource and service specification), orchestration and fulfillment.</li>
+                <li>Built lead scoring and classification logic, with tasks created automatically across Lead, Opportunity, Quote and Order.</li>
+                <li>Integrated Logik.io CPQ with ServiceNow, mapping catalog items to blueprints for configurable offerings while non-configurable products are handled natively.</li>
+                <li>Implemented customer-specific price lists and tailored customer quote templates.</li>
+                <li>Configured in-app notifications for internal agents and managers, and automated emails for external customers.</li>
+              </ul>
+              <div class="tagRow">
+                <span class="tag">Sales &amp; Order Management</span>
+                <span class="tag">Logik.io CPQ</span>
+                <span class="tag">Order Decomposition</span>
+                <span class="tag">Price Lists</span>
+                <span class="tag">Notifications</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
   </section>
 
   <section id="certifications">
@@ -192,22 +309,22 @@
     <ul>
       <li><a class="contactInfo" href="./Certifications/Ragul_Raguraman_CMPro_Delivery_Accreditation.pdf" download>Contract Management Pro Delivery Accreditation — ServiceNow <span class="projectMeta">Download PDF</span></a></li>
       <li><a class="contactInfo" href="./Certifications/Ragul_Raguraman_Flows_Flow_Designer.pdf" download>Flows (Flow Designer) — ServiceNow <span class="projectMeta">Download PDF</span></a></li>
-      <li><a class="contactInfo" href="./Certifications/Ragul_Raguraman_NPTEL_Programming_in_Java.pdf" download>Programming in Java — NPTEL, IIT Kharagpur <span class="projectMeta">Download PDF</span></a></li>
+      <li><a class="contactInfo" href="./Certifications/Ragul_Raguraman_NPTEL_Programming_in_Java.pdf" download>Programming in Java — NPTEL, IIT Kharagpur <span class="projectMeta">Download PDF</span></a> <a class="certVerify" href="https://nptel.ac.in/noc/E_Certificate/NPTEL24CS43S95380403330651764" target="_blank" rel="noopener">Verify</a></li>
     </ul>
   </section>
 
   <section id="education">
     <h2 class="subHeadings">Education</h2>
     <ul>
-      <li>B.Sc. Computer Science | <strong>76% CGPA</strong><br> <a class="educatedAt" href="https://rvscas.ac.in/">RVS College of Arts and Science</a>, Sulur (2023 - 2026)</li>
+      <li>B.Sc. Computer Science<br> <a class="educatedAt" href="https://rvscas.ac.in/">RVS College of Arts and Science</a>, Sulur (2023 - 2026)</li>
     </ul>
   </section>
 
   <section id="contact">
     <h2 class="subHeadings">Contact me</h2>
-    <p class="contents">Email : <a class="contactInfo" href="https://mail.google.com/mail/?view=cm&to=ragulraguraman1269@gmail.com&su=Contact%20from%20Portfolio%20Website&body=Hi%20Ragul" target="_blank"><b>ragulraguraman1269@gmail.com</b></a></p>
-    <p class="contents">LinkedIn : <a class="contactInfo" href="https://www.linkedin.com/in/ragulraguraman"><b>Ragul Raguraman</b></a></p>
-    <p class="contents">GitHub : <a class="contactInfo" href="https://github.com/23CSBRAGULR"><b>23CSBRAGULR</b></a></p>
+    <p class="contents">Email : <a class="contactInfo" href="mailto:ragulraguraman1269@gmail.com?subject=Contact%20from%20Portfolio%20Website"><b>ragulraguraman1269@gmail.com</b></a></p>
+    <p class="contents">LinkedIn : <a class="contactInfo" href="https://www.linkedin.com/in/ragulraguraman" target="_blank" rel="noopener"><b>Ragul Raguraman</b></a></p>
+    <p class="contents">GitHub : <a class="contactInfo" href="https://github.com/23CSBRAGULR" target="_blank" rel="noopener"><b>23CSBRAGULR</b></a></p>
   </section>
 
   <footer>
@@ -216,7 +333,7 @@
 
   <script>
     const nav = document.querySelector('nav');
-    const navLinks = document.querySelectorAll('nav a');
+    const navLinks = document.querySelectorAll('nav ul a');
     const sections = Array.from(document.querySelectorAll('section[id]'));
 
     // Keep section headings clear of the pinned menu, whatever its height on this screen
@@ -269,6 +386,36 @@
         // Move focus to the section so the clicked link doesn't keep its focus box
         section.setAttribute('tabindex', '-1');
         section.focus({ preventScroll: true });
+      });
+    });
+
+    // Projects: only one open at a time
+    const projectItems = document.querySelectorAll('.projectItem');
+    projectItems.forEach(item => {
+      const header = item.querySelector('.projectHeader');
+      header.addEventListener('click', () => {
+        const opening = !item.classList.contains('open');
+        // If an open project above this one is about to close, the page will shift up by its height
+        const previous = document.querySelector('.projectItem.open');
+        let shift = 0;
+        if (opening && previous && previous !== item &&
+            (previous.compareDocumentPosition(item) & Node.DOCUMENT_POSITION_FOLLOWING)) {
+          shift = previous.querySelector('.projectBody').getBoundingClientRect().height;
+        }
+        projectItems.forEach(other => {
+          other.classList.remove('open');
+          other.querySelector('.projectHeader').setAttribute('aria-expanded', 'false');
+        });
+        if (opening) {
+          item.classList.add('open');
+          header.setAttribute('aria-expanded', 'true');
+          // Keep the project that was clicked in view, just below the pinned menu
+          const topAfter = header.getBoundingClientRect().top - shift;
+          const minTop = nav.offsetHeight + 16;
+          if (topAfter < minTop) {
+            window.scrollBy({ top: topAfter - minTop, behavior: 'smooth' });
+          }
+        }
       });
     });
   </script>

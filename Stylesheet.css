@@ -134,25 +134,87 @@ header {
     }
     .contactBtn {
       display: inline-block;
-      padding: 0.6rem 1.2rem;
+      padding: calc(0.6rem - 3px) calc(1.2rem - 3px);
       margin: 0;
       background-color: #2e2e2e;
       color: #d9d9d9;
+      border: 3px solid transparent;
       border-radius: 20px;
       text-decoration: none;
       font-weight: 600;
-      transition: background 0.4s ease, transform 0.2s ease;
+      transition: background-color 0.45s ease, color 0.45s ease, border-color 0.45s ease, border-radius 0.45s ease;
     }
     .contactBtn:hover {
       background-color: #505050;
       color: #eaeaea;
-      border-width: 3px;
-      border-style: solid;
       border-color: #2e2e2e;
-      transition: border-width 0.1s ease;
-      transform: border-radius 1s ease;
       border-radius: 10px;
     }
+
+/* ---------- Buttons at the two ends of the pinned menu ---------- */
+.navBtn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 0.85rem;
+    padding: calc(0.45rem - 3px) calc(1rem - 3px);
+    background-color: #3a3a3a;
+}
+.navBtn:hover {
+    background-color: #505050;
+}
+.navBtnLeft {
+    left: 1.5rem;
+}
+.navBtnRight {
+    right: 1.5rem;
+}
+/* Same buttons in the header, used on smaller screens */
+.headerBtns {
+    display: none;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+.headerBtns .contactBtn {
+    font-size: 0.85rem;
+    padding: calc(0.45rem - 3px) calc(1rem - 3px);
+    background-color: #3a3a3a;
+}
+.headerBtns .contactBtn:hover {
+    background-color: #505050;
+}
+@media (max-width: 1200px) {
+    .navBtn {
+        display: none;
+    }
+    .headerBtns {
+        display: flex;
+    }
+}
+
+/* ---------- Links on company names, certificates ---------- */
+.companyLink {
+    color: inherit;
+    text-decoration: none;
+    border-bottom: 1px dotted rgba(255, 255, 255, 0.35);
+    transition: color 0.3s ease, border-color 0.3s ease;
+}
+.companyLink:hover {
+    color: #ffffff;
+    border-bottom-color: #ffffff;
+}
+.certVerify {
+    color: #b5b5b5;
+    font-size: 0.85rem;
+    margin-left: 0.4rem;
+    text-underline-offset: 3px;
+    transition: color 0.3s ease;
+}
+.certVerify:hover {
+    color: #ffffff;
+}
 
 /* ---------- New: Skills section ---------- */
 .skillGroup {
@@ -235,27 +297,49 @@ header {
     margin-bottom: 0;
 }
 
-/* ---------- New: Projects section ---------- */
+/* ---------- Projects: accordion, one open at a time ---------- */
 .projectList {
-    list-style: none;
-    padding: 0;
     margin: 0;
+    padding: 0;
+    overflow-anchor: none; /* the page script keeps the clicked project in view */
 }
-.projectList li {
-    padding: 1rem 0;
+.projectItem {
     border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
-.projectList li:last-child {
+.projectItem:last-child {
     border-bottom: none;
-    padding-bottom: 0;
 }
-.projectList li:first-child {
+.projectHeader {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem 0;
+    background: none;
+    border: none;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+.projectItem:first-child .projectHeader {
     padding-top: 0;
 }
+.projectHeader:focus-visible {
+    outline: 1px solid rgba(255, 255, 255, 0.5);
+    outline-offset: 4px;
+    border-radius: 6px;
+}
 .projectTitle {
-    margin: 0 0 0.35rem 0;
+    display: block;
+    margin: 0;
     font-weight: 600;
     color: #ffffff;
+    transition: color 0.3s ease;
+}
+.projectHeader:hover .projectTitle {
+    color: #f2f2f2;
 }
 .projectMeta {
     font-weight: 400;
@@ -263,10 +347,53 @@ header {
     font-size: 0.85rem;
     margin-left: 0.4rem;
 }
-.projectList li p:last-child {
-    margin: 0;
+.chevron {
+    flex-shrink: 0;
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: #b5b5b5;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    transition: transform 0.35s ease, stroke 0.3s ease;
+}
+.projectHeader:hover .chevron {
+    stroke: #ffffff;
+}
+.projectItem.open .chevron {
+    transform: rotate(180deg);
+}
+.projectBody {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.4s ease;
+}
+.projectItem.open .projectBody {
+    grid-template-rows: 1fr;
+}
+.projectInner {
+    overflow: hidden;
+}
+.projectContent {
+    padding-bottom: 1.1rem;
+}
+.projectContent p {
+    margin: 0 0 0.5rem 0;
     font-size: 0.95rem;
     line-height: 1.6;
+}
+.projectContent ul {
+    margin: 0 0 0.9rem 0;
+    padding-left: 1.2rem;
+}
+.projectContent li {
+    margin-bottom: 0.35rem;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+.projectContent .tag {
+    font-size: 0.8rem;
 }
 
 @media (max-width: 600px) {
