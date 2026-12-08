@@ -397,6 +397,15 @@ header {
 }
 
 @media (max-width: 600px) {
+  /* Certificates: "Download PDF" and "Verify" share one line under the name */
+  #certifications .projectMeta {
+    display: inline;
+    margin-left: 0;
+  }
+  #certifications .projectMeta::before {
+    content: "\A";
+    white-space: pre;
+  }
   body {
     font-size: 16px;
     padding: 1rem;
